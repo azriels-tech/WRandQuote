@@ -1,0 +1,19 @@
+body{
+	font-family: Segoe UI;
+}
+
+.container{
+	margin: 200px 350px 0px 350px;
+	border: solid;
+	border-radius: 20px;
+	text-align: center;
+}
+
+.text-quote{
+	text-align: center;
+	padding: 10px;
+}
+
+.qbut{
+	padding: 10px;
+}
